@@ -1,11 +1,15 @@
 {
   "sources": [
     {
-      "tracks": {},
+      "tracks": {
+        "36063265": { "title": "Школа" }
+      },
       "tracksStorages": [
         {
           "urlTemplate": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/tracks/%%",
-          "tracks": {}
+          "tracks": {
+            "36063265": "36063265.flac"
+          }
         }
       ]
     }
