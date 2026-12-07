@@ -1,6 +1,44 @@
 {
   "sources": [
     {
+      "artists": {
+        "593298": {
+          "id": 593298,
+          "name": "Tyler, The Creator",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+            "prefix": "8fb1ae5e.p.593298/"
+          }
+        },
+        "631822": {
+          "id": 631822,
+          "name": "A$AP Rocky",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+            "prefix": "89e82d5f.p.631822/"
+          }
+        },
+        "999165": {
+          "id": 999165,
+          "name": "Travis Scott",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+            "prefix": "a2cf86a0.p.999165/"
+          }
+        },
+        "17605093": {
+          "id": 17605093,
+          "name": "JDFLAG",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+            "prefix": "6629f08c.p.17605093/"
+          }
+        }
+      },
       "tracks": {
         "36063265": {
           "title": "Школа"
@@ -2944,6 +2982,1266 @@
             }
           ],
           "durationMs": 166750
+        },
+        "600000000000173": {
+          "title": "Palace",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 162960
+        },
+        "600000000000174": {
+          "title": "Peso",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 169560
+        },
+        "600000000000175": {
+          "title": "Bass",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 195507
+        },
+        "600000000000176": {
+          "title": "Wassup",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 158133
+        },
+        "600000000000177": {
+          "title": "Brand New Guy (feat. ScHoolboy Q)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 290013
+        },
+        "600000000000178": {
+          "title": "Purple Swag",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 118360
+        },
+        "600000000000179": {
+          "title": "Get Lit (feat. Fat Tony)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 178693
+        },
+        "600000000000180": {
+          "title": "Trilla (feat. A$AP Nast & A$AP Twelvyy)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 244173
+        },
+        "600000000000181": {
+          "title": "Keep It G (feat. Chace Infinite & SpaceGhostPurrp)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 230933
+        },
+        "600000000000182": {
+          "title": "Houston Old Head",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 258080
+        },
+        "600000000000183": {
+          "title": "Acid Drip",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 123427
+        },
+        "600000000000184": {
+          "title": "Leaf (feat. Main Attrakionz)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 283240
+        },
+        "600000000000185": {
+          "title": "Roll One Up",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 160440
+        },
+        "600000000000186": {
+          "title": "Demons",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 180080
+        },
+        "600000000000187": {
+          "title": "Sandman",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 200160
+        },
+        "600000000000188": {
+          "title": "Long Live A$AP",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 289587
+        },
+        "600000000000189": {
+          "title": "Goldie",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 192067
+        },
+        "600000000000190": {
+          "title": "PMW (All I Really Need) Feat. ScHoolboy Q",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 234773
+        },
+        "600000000000191": {
+          "title": "LVL",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 220133
+        },
+        "600000000000192": {
+          "title": "Hell Feat. Santigold",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 231787
+        },
+        "600000000000193": {
+          "title": "Pain Feat. Overdoz",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 233267
+        },
+        "600000000000194": {
+          "title": "Fuckin' Problems Feat. Drake, 2 Chainz & Kendrick Lamar",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 233787
+        },
+        "600000000000195": {
+          "title": "Wild For The Night Feat. Skrillex",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 209493
+        },
+        "600000000000196": {
+          "title": "1 Train Feat. Kendrick Lamar, Joey Bada$$, Yelawolf, Danny Brown, Action Bronson & Big K.R.I.T.",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 372173
+        },
+        "600000000000197": {
+          "title": "Fashion Killa",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 236280
+        },
+        "600000000000198": {
+          "title": "Phoenix",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 233880
+        },
+        "600000000000199": {
+          "title": "Suddenly",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 270707
+        },
+        "600000000000200": {
+          "title": "Jodye (Bonus Track)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 260760
+        },
+        "600000000000201": {
+          "title": "Ghetto Symphony Feat. Gunplay & A$AP Ferg (Bonus Track)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 237733
+        },
+        "600000000000202": {
+          "title": "Angels (Bonus Track)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 228120
+        },
+        "600000000000203": {
+          "title": "I Come Apart Feat. Florence Welch (Bonus Track)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 217947
+        },
+        "600000000000204": {
+          "title": "Holy Ghost (feat. Joe Fox)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 191200
+        },
+        "600000000000205": {
+          "title": "Canal St. (feat. Bones)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 227427
+        },
+        "600000000000206": {
+          "title": "Fine Whine (feat. Future & M.I.A.)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 218547
+        },
+        "600000000000207": {
+          "title": "L$D",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 238307
+        },
+        "600000000000208": {
+          "title": "Excuse Me",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 238053
+        },
+        "600000000000209": {
+          "title": "JD",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 105827
+        },
+        "600000000000210": {
+          "title": "Lord Pretty Flacko Jodye 2 (LPFJ2)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 126960
+        },
+        "600000000000211": {
+          "title": "Electric Body (feat. ScHoolboy Q)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 255253
+        },
+        "600000000000212": {
+          "title": "Jukebox Joints (feat. Joe Fox & Kanye West)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 323960
+        },
+        "600000000000213": {
+          "title": "Max B (feat. Joe Fox)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 241133
+        },
+        "600000000000214": {
+          "title": "Pharsyde (feat. Joe Fox)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 222333
+        },
+        "600000000000215": {
+          "title": "Wavybone (feat. Juicy J & UGK)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 303000
+        },
+        "600000000000216": {
+          "title": "West Side Highway (feat. James Fauntleroy)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 176907
+        },
+        "600000000000217": {
+          "title": "Better Things",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 199467
+        },
+        "600000000000218": {
+          "title": "M'$ (feat. Lil Wayne)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 233400
+        },
+        "600000000000219": {
+          "title": "Dreams (Interlude)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 136773
+        },
+        "600000000000220": {
+          "title": "Everyday (feat. Rod Stewert & Miguel)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 260987
+        },
+        "600000000000221": {
+          "title": "Back Home (feat. Mos Def, Acyde & Yams)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 278093
+        },
+        "600000000000222": {
+          "title": "Distorted Records",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 140133
+        },
+        "600000000000223": {
+          "title": "A$AP Forever REMIX (feat. Moby, T.I. & Kid Cudi)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 315773
+        },
+        "600000000000224": {
+          "title": "Tony Tone",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 208373
+        },
+        "600000000000225": {
+          "title": "Fukk Sleep (feat. FKA twigs)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 192973
+        },
+        "600000000000226": {
+          "title": "Praise The Lord (Da Shine) (feat. Skepta)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 205040
+        },
+        "600000000000227": {
+          "title": "CALLDROPS (feat. Kodak Black)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 162373
+        },
+        "600000000000228": {
+          "title": "Buck Shots",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 167813
+        },
+        "600000000000229": {
+          "title": "Gunz N Butter (feat. Juicy J)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 213573
+        },
+        "600000000000230": {
+          "title": "Brotha Man (feat. French Montana)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 216080
+        },
+        "600000000000231": {
+          "title": "OG Beeper",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 155893
+        },
+        "600000000000232": {
+          "title": "Kids Turned Out Fine",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 183120
+        },
+        "600000000000233": {
+          "title": "Hun43rd",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 242747
+        },
+        "600000000000234": {
+          "title": "Changes",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 314653
+        },
+        "600000000000235": {
+          "title": "Black Tux, White Collar",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 162987
+        },
+        "600000000000236": {
+          "title": "Purity (feat. Frank Ocean)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 262360
+        },
+        "600000000000237": {
+          "title": "Babushka Boi",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 187105
+        },
+        "600000000000238": {
+          "title": "ORDER OF PROTECTION",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 171845
+        },
+        "600000000000239": {
+          "title": "HELICOPTER",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 160967
+        },
+        "600000000000240": {
+          "title": "INTERROGATION (SKIT)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 49047
+        },
+        "600000000000241": {
+          "title": "STOLE YA FLOW",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 199016
+        },
+        "600000000000242": {
+          "title": "STAY HERE 4 LIFE (feat. Brent Faiyaz)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 346094
+        },
+        "600000000000243": {
+          "title": "PLAYA",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 227424
+        },
+        "600000000000244": {
+          "title": "NO TRESPASSING",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 195130
+        },
+        "600000000000245": {
+          "title": "STOP SNITCHING (feat. BossMan Dlow & Sauce Walka)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 200171
+        },
+        "600000000000246": {
+          "title": "STFU (feat. Slay Squad)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 178674
+        },
+        "600000000000247": {
+          "title": "PUNK ROCKY",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 234151
+        },
+        "600000000000248": {
+          "title": "AIR FORCE (BLACK DEMARCO)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 224280
+        },
+        "600000000000249": {
+          "title": "WHISKEY (RELEASE ME) (feat. Gorillaz & Westside Gunn)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 245988
+        },
+        "600000000000250": {
+          "title": "ROBBERY (feat. Doechii)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 235206
+        },
+        "600000000000251": {
+          "title": "DON'T BE DUMB / TRIP BABY",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 285634
+        },
+        "600000000000252": {
+          "title": "THE END (feat. will.i.am & Jessica Pratt)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 214778
+        },
+        "600000000000253": {
+          "title": "SWAT TEAM",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 192333
+        },
+        "600000000000254": {
+          "title": "FISH N STEAK (WHAT IT IS) (feat. Tyler, The Creator & Jozzy)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 229102
+        },
+        "600000000000255": {
+          "title": "FLACKITO JODYE (feat. Tokischa)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 140143
+        },
+        "600000000000256": {
+          "title": "I Smoked Away My Brain (I'm God x Demons Mashup) (feat. Imogen Heap & Clams Casino)",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "durationMs": 190286
         }
       },
       "albums": {
@@ -3844,6 +5142,379 @@
               }
             ]
           ]
+        },
+        "2100000015": {
+          "title": "LIVE.LOVE.A$AP",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000015.jpg",
+          "releaseDate": "2011-10-31T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000173"
+              },
+              {
+                "id": "600000000000174"
+              },
+              {
+                "id": "600000000000175"
+              },
+              {
+                "id": "600000000000176"
+              },
+              {
+                "id": "600000000000177"
+              },
+              {
+                "id": "600000000000178"
+              },
+              {
+                "id": "600000000000179"
+              },
+              {
+                "id": "600000000000180"
+              },
+              {
+                "id": "600000000000181"
+              },
+              {
+                "id": "600000000000182"
+              },
+              {
+                "id": "600000000000183"
+              },
+              {
+                "id": "600000000000184"
+              },
+              {
+                "id": "600000000000185"
+              },
+              {
+                "id": "600000000000186"
+              },
+              {
+                "id": "600000000000187"
+              }
+            ]
+          ]
+        },
+        "2100000016": {
+          "title": "LONG.LIVE.A$AP",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000016.jpg",
+          "releaseDate": "2013-01-15T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000188"
+              },
+              {
+                "id": "600000000000189"
+              },
+              {
+                "id": "600000000000190"
+              },
+              {
+                "id": "600000000000191"
+              },
+              {
+                "id": "600000000000192"
+              },
+              {
+                "id": "600000000000193"
+              },
+              {
+                "id": "600000000000194"
+              },
+              {
+                "id": "600000000000195"
+              },
+              {
+                "id": "600000000000196"
+              },
+              {
+                "id": "600000000000197"
+              },
+              {
+                "id": "600000000000198"
+              },
+              {
+                "id": "600000000000199"
+              },
+              {
+                "id": "600000000000200"
+              },
+              {
+                "id": "600000000000201"
+              },
+              {
+                "id": "600000000000202"
+              },
+              {
+                "id": "600000000000203"
+              }
+            ]
+          ]
+        },
+        "2100000017": {
+          "title": "At.Long.Last.A$AP",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000017.jpg",
+          "releaseDate": "2015-05-26T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000204"
+              },
+              {
+                "id": "600000000000205"
+              },
+              {
+                "id": "600000000000206"
+              },
+              {
+                "id": "600000000000207"
+              },
+              {
+                "id": "600000000000208"
+              },
+              {
+                "id": "600000000000209"
+              },
+              {
+                "id": "600000000000210"
+              },
+              {
+                "id": "600000000000211"
+              },
+              {
+                "id": "600000000000212"
+              },
+              {
+                "id": "600000000000213"
+              },
+              {
+                "id": "600000000000214"
+              },
+              {
+                "id": "600000000000215"
+              },
+              {
+                "id": "600000000000216"
+              },
+              {
+                "id": "600000000000217"
+              },
+              {
+                "id": "600000000000218"
+              },
+              {
+                "id": "600000000000219"
+              },
+              {
+                "id": "600000000000220"
+              },
+              {
+                "id": "600000000000221"
+              }
+            ]
+          ]
+        },
+        "2100000018": {
+          "title": "TESTING",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000018.jpg",
+          "releaseDate": "2018-05-25T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000222"
+              },
+              {
+                "id": "600000000000223"
+              },
+              {
+                "id": "600000000000224"
+              },
+              {
+                "id": "600000000000225"
+              },
+              {
+                "id": "600000000000226"
+              },
+              {
+                "id": "600000000000227"
+              },
+              {
+                "id": "600000000000228"
+              },
+              {
+                "id": "600000000000229"
+              },
+              {
+                "id": "600000000000230"
+              },
+              {
+                "id": "600000000000231"
+              },
+              {
+                "id": "600000000000232"
+              },
+              {
+                "id": "600000000000233"
+              },
+              {
+                "id": "600000000000234"
+              },
+              {
+                "id": "600000000000235"
+              },
+              {
+                "id": "600000000000236"
+              }
+            ]
+          ]
+        },
+        "2100000019": {
+          "title": "Babushka Boi",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000019.jpg",
+          "releaseDate": "2019-08-28T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000237"
+              }
+            ]
+          ],
+          "type": "single"
+        },
+        "2100000020": {
+          "title": "Don't Be Dumb",
+          "artists": [
+            {
+              "id": 631822,
+              "name": "A$AP Rocky",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/176019/89e82d5f.p.631822/%%",
+                "prefix": "89e82d5f.p.631822/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000020.jpg",
+          "releaseDate": "2026-01-16T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000238"
+              },
+              {
+                "id": "600000000000239"
+              },
+              {
+                "id": "600000000000240"
+              },
+              {
+                "id": "600000000000241"
+              },
+              {
+                "id": "600000000000242"
+              },
+              {
+                "id": "600000000000243"
+              },
+              {
+                "id": "600000000000244"
+              },
+              {
+                "id": "600000000000245"
+              },
+              {
+                "id": "600000000000246"
+              },
+              {
+                "id": "600000000000247"
+              },
+              {
+                "id": "600000000000248"
+              },
+              {
+                "id": "600000000000249"
+              },
+              {
+                "id": "600000000000250"
+              },
+              {
+                "id": "600000000000251"
+              },
+              {
+                "id": "600000000000252"
+              },
+              {
+                "id": "600000000000253"
+              },
+              {
+                "id": "600000000000254"
+              },
+              {
+                "id": "600000000000255"
+              },
+              {
+                "id": "600000000000256"
+              }
+            ]
+          ]
         }
       },
       "tracksStorages": [
@@ -4076,39 +5747,94 @@
             "600000000000169": "600000000000169.flac",
             "600000000000170": "600000000000170.flac",
             "600000000000171": "600000000000171.flac",
-            "600000000000172": "600000000000172.flac"
+            "600000000000172": "600000000000172.flac",
+            "600000000000173": "600000000000173.flac",
+            "600000000000174": "600000000000174.flac",
+            "600000000000175": "600000000000175.flac",
+            "600000000000176": "600000000000176.flac",
+            "600000000000177": "600000000000177.flac",
+            "600000000000178": "600000000000178.flac",
+            "600000000000179": "600000000000179.flac",
+            "600000000000180": "600000000000180.flac",
+            "600000000000181": "600000000000181.flac",
+            "600000000000182": "600000000000182.flac",
+            "600000000000183": "600000000000183.flac",
+            "600000000000184": "600000000000184.flac",
+            "600000000000185": "600000000000185.flac",
+            "600000000000186": "600000000000186.flac",
+            "600000000000187": "600000000000187.flac",
+            "600000000000188": "600000000000188.flac",
+            "600000000000189": "600000000000189.flac",
+            "600000000000190": "600000000000190.flac",
+            "600000000000191": "600000000000191.flac",
+            "600000000000192": "600000000000192.flac",
+            "600000000000193": "600000000000193.flac",
+            "600000000000194": "600000000000194.flac",
+            "600000000000195": "600000000000195.flac",
+            "600000000000196": "600000000000196.flac",
+            "600000000000197": "600000000000197.flac",
+            "600000000000198": "600000000000198.flac",
+            "600000000000199": "600000000000199.flac",
+            "600000000000200": "600000000000200.flac",
+            "600000000000201": "600000000000201.flac",
+            "600000000000202": "600000000000202.flac",
+            "600000000000203": "600000000000203.flac",
+            "600000000000204": "600000000000204.flac",
+            "600000000000205": "600000000000205.flac",
+            "600000000000206": "600000000000206.flac",
+            "600000000000207": "600000000000207.flac",
+            "600000000000208": "600000000000208.flac",
+            "600000000000209": "600000000000209.flac",
+            "600000000000210": "600000000000210.flac",
+            "600000000000211": "600000000000211.flac",
+            "600000000000212": "600000000000212.flac",
+            "600000000000213": "600000000000213.flac",
+            "600000000000214": "600000000000214.flac",
+            "600000000000215": "600000000000215.flac",
+            "600000000000216": "600000000000216.flac",
+            "600000000000217": "600000000000217.flac",
+            "600000000000218": "600000000000218.flac",
+            "600000000000219": "600000000000219.flac",
+            "600000000000220": "600000000000220.flac",
+            "600000000000221": "600000000000221.flac",
+            "600000000000222": "600000000000222.flac",
+            "600000000000223": "600000000000223.flac",
+            "600000000000224": "600000000000224.flac",
+            "600000000000225": "600000000000225.flac",
+            "600000000000226": "600000000000226.flac",
+            "600000000000227": "600000000000227.flac",
+            "600000000000228": "600000000000228.flac",
+            "600000000000229": "600000000000229.flac",
+            "600000000000230": "600000000000230.flac",
+            "600000000000231": "600000000000231.flac",
+            "600000000000232": "600000000000232.flac",
+            "600000000000233": "600000000000233.flac",
+            "600000000000234": "600000000000234.flac",
+            "600000000000235": "600000000000235.flac",
+            "600000000000236": "600000000000236.flac",
+            "600000000000237": "600000000000237.flac",
+            "600000000000238": "600000000000238.flac",
+            "600000000000239": "600000000000239.flac",
+            "600000000000240": "600000000000240.flac",
+            "600000000000241": "600000000000241.flac",
+            "600000000000242": "600000000000242.flac",
+            "600000000000243": "600000000000243.flac",
+            "600000000000244": "600000000000244.flac",
+            "600000000000245": "600000000000245.flac",
+            "600000000000246": "600000000000246.flac",
+            "600000000000247": "600000000000247.flac",
+            "600000000000248": "600000000000248.flac",
+            "600000000000249": "600000000000249.flac",
+            "600000000000250": "600000000000250.flac",
+            "600000000000251": "600000000000251.flac",
+            "600000000000252": "600000000000252.flac",
+            "600000000000253": "600000000000253.flac",
+            "600000000000254": "600000000000254.flac",
+            "600000000000255": "600000000000255.flac",
+            "600000000000256": "600000000000256.flac"
           }
         }
-      ],
-      "artists": {
-        "593298": {
-          "id": 593298,
-          "name": "Tyler, The Creator",
-          "cover": {
-            "type": "from-artist-photos",
-            "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
-            "prefix": "8fb1ae5e.p.593298/"
-          }
-        },
-        "999165": {
-          "id": 999165,
-          "name": "Travis Scott",
-          "cover": {
-            "type": "from-artist-photos",
-            "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
-            "prefix": "a2cf86a0.p.999165/"
-          }
-        },
-        "17605093": {
-          "id": 17605093,
-          "name": "JDFLAG",
-          "cover": {
-            "type": "from-artist-photos",
-            "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
-            "prefix": "6629f08c.p.17605093/"
-          }
-        }
-      }
+      ]
     }
   ]
 }
