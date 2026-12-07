@@ -100,7 +100,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 69657,
@@ -173,7 +178,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 95385,
@@ -198,7 +208,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 64400,
@@ -355,7 +370,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 189774
@@ -365,7 +385,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 159943
@@ -375,7 +400,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 209447
@@ -385,7 +415,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 69042
@@ -395,7 +430,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 179063
@@ -405,7 +445,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 269314
@@ -415,7 +460,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 190306
@@ -425,7 +475,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 409761
@@ -435,7 +490,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 191905
@@ -445,7 +505,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 401555
@@ -455,7 +520,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 334365
@@ -465,7 +535,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 248583
@@ -475,7 +550,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 396733
@@ -485,7 +565,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 194222
@@ -495,7 +580,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 194762
@@ -505,7 +595,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 36108
@@ -515,7 +610,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 180377
@@ -525,7 +625,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 204856
@@ -535,7 +640,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 237815
@@ -545,7 +655,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 223336
@@ -555,7 +670,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 320421
@@ -565,7 +685,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 206609
@@ -575,7 +700,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 255694
@@ -585,7 +715,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 59971
@@ -595,7 +730,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 225347
@@ -605,7 +745,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 224872
@@ -615,7 +760,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 235011
@@ -625,7 +775,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 200684
@@ -635,7 +790,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 190073
@@ -645,7 +805,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 212016
@@ -655,7 +820,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 14627
@@ -665,7 +835,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 177219
@@ -675,7 +850,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 195327
@@ -685,7 +865,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 210253
@@ -695,7 +880,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 179003
@@ -705,7 +895,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 205637
@@ -715,7 +910,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 375387
@@ -725,7 +925,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 161200
@@ -735,7 +940,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 265480
@@ -745,7 +955,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 197020
@@ -755,7 +970,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 165413
@@ -765,7 +985,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 284364
@@ -775,7 +1000,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 253834
@@ -785,7 +1015,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 240742
@@ -795,7 +1030,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 168421
@@ -805,7 +1045,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 269622
@@ -815,7 +1060,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 255916
@@ -825,7 +1075,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 253910
@@ -835,7 +1090,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 182326
@@ -845,7 +1105,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 207273
@@ -855,7 +1120,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 280791
@@ -865,7 +1135,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 279479
@@ -875,7 +1150,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 154233
@@ -885,7 +1165,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "durationMs": 269704
@@ -895,7 +1180,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 74355
@@ -905,7 +1195,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 83873
@@ -915,7 +1210,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 90256
@@ -925,7 +1225,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 84990
@@ -935,7 +1240,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 70398
@@ -945,7 +1255,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 77851
@@ -955,7 +1270,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 190550
@@ -965,7 +1285,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 84898
@@ -975,7 +1300,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 100023
@@ -985,7 +1315,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "durationMs": 58749
@@ -995,7 +1330,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 200413
@@ -1005,7 +1345,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 272773
@@ -1015,7 +1360,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 186207
@@ -1025,7 +1375,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 208488
@@ -1035,7 +1390,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 285480
@@ -1045,7 +1405,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 314424
@@ -1055,7 +1420,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 254092
@@ -1065,7 +1435,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 274208
@@ -1075,7 +1450,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 244021
@@ -1085,7 +1465,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 270441
@@ -1095,7 +1480,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 219916
@@ -1105,7 +1495,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 130681
@@ -1115,7 +1510,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 214000
@@ -1125,7 +1525,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 116147
@@ -1135,7 +1540,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 276764
@@ -1145,7 +1555,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 216003
@@ -1155,7 +1570,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 180845
@@ -1165,7 +1585,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 231730
@@ -1175,7 +1600,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 351246
@@ -1185,7 +1615,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 461842
@@ -1195,7 +1630,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 235685
@@ -1205,7 +1645,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 339061
@@ -1215,7 +1660,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 307004
@@ -1225,7 +1675,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 321553
@@ -1235,7 +1690,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 166320
@@ -1245,7 +1705,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 262705
@@ -1255,7 +1720,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 242504
@@ -1265,7 +1735,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 349924
@@ -1275,7 +1750,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 208635
@@ -1285,7 +1765,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 235536
@@ -1295,7 +1780,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 219361
@@ -1305,7 +1795,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 201263
@@ -1315,7 +1810,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 272501
@@ -1325,7 +1825,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 226397
@@ -1335,7 +1840,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 286236
@@ -1345,7 +1855,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 213863
@@ -1355,7 +1870,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 191623
@@ -1365,7 +1885,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 222318
@@ -1375,7 +1900,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 176488
@@ -1385,7 +1915,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 243837
@@ -1395,7 +1930,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 313909
@@ -1405,7 +1945,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 252256
@@ -1415,7 +1960,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 200453
@@ -1425,7 +1975,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 207107
@@ -1435,7 +1990,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 216945
@@ -1445,7 +2005,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 270715
@@ -1455,7 +2020,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 180183
@@ -1465,7 +2035,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 312820
@@ -1475,7 +2050,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 185610
@@ -1485,7 +2065,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 338438
@@ -1495,7 +2080,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 218283
@@ -1505,7 +2095,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 145588
@@ -1515,7 +2110,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 231964
@@ -1525,7 +2125,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 196138
@@ -1535,7 +2140,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 156886
@@ -1545,7 +2155,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 142969
@@ -1555,7 +2170,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 150043
@@ -1565,7 +2185,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 198408
@@ -1575,7 +2200,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 176720
@@ -1585,7 +2215,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 190557
@@ -1595,7 +2230,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 217828
@@ -1605,7 +2245,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 209116
@@ -1615,7 +2260,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 244874
@@ -1625,7 +2275,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 46837
@@ -1635,7 +2290,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 244761
@@ -1645,7 +2305,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 157133
@@ -1655,7 +2320,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 157712
@@ -1665,7 +2335,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 250142
@@ -1675,7 +2350,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 181145
@@ -1685,7 +2365,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 222085
@@ -1695,7 +2380,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 184889
@@ -1705,7 +2395,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 255413
@@ -1715,7 +2410,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 251250
@@ -1725,7 +2425,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 127992
@@ -1735,7 +2440,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 204447
@@ -1745,7 +2455,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 246134
@@ -1755,7 +2470,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 191701
@@ -1765,7 +2485,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 274138
@@ -1775,7 +2500,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 211582
@@ -1785,7 +2515,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 223174
@@ -1795,7 +2530,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 258843
@@ -1805,7 +2545,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 154964
@@ -1815,7 +2560,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 366593
@@ -1825,7 +2575,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 163072
@@ -1835,7 +2590,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 226715
@@ -1845,7 +2605,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 185221
@@ -1855,7 +2620,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 353755
@@ -1865,7 +2635,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 314836
@@ -1875,7 +2650,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 31508
@@ -1885,7 +2665,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 184790
@@ -1895,7 +2680,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 222986
@@ -1905,7 +2695,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 170498
@@ -1915,7 +2710,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 238249
@@ -1925,7 +2725,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 174532
@@ -1935,7 +2740,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 144841
@@ -1945,7 +2755,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 272410
@@ -1955,7 +2770,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 184631
@@ -1965,7 +2785,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 272941
@@ -1975,7 +2800,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 129604
@@ -1985,7 +2815,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 234655
@@ -1995,7 +2830,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 250983
@@ -2005,7 +2845,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 193184
@@ -2015,7 +2860,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 183321
@@ -2025,7 +2875,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 132490
@@ -2035,7 +2890,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 328574
@@ -2045,7 +2905,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 156157
@@ -2055,7 +2920,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 172055
@@ -2065,7 +2935,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "durationMs": 166750
@@ -2179,7 +3054,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000001.jpg",
@@ -2233,7 +3113,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000002.jpeg",
@@ -2290,7 +3175,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000003.jpg",
@@ -2341,7 +3231,12 @@
           "artists": [
             {
               "id": 593298,
-              "name": "Tyler, The Creator"
+              "name": "Tyler, The Creator",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+                "prefix": "8fb1ae5e.p.593298/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000004.jpg",
@@ -2401,7 +3296,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000005.jpg",
@@ -2422,7 +3322,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000006.jpg",
@@ -2452,7 +3357,12 @@
           "artists": [
             {
               "id": 17605093,
-              "name": "JDFLAG"
+              "name": "JDFLAG",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+                "prefix": "6629f08c.p.17605093/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000007.jpg",
@@ -2476,7 +3386,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000008.jpg",
@@ -2542,7 +3457,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000009.jpg",
@@ -2599,7 +3519,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000010.jpg",
@@ -2656,7 +3581,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000011.jpg",
@@ -2722,7 +3652,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000012.jpg",
@@ -2758,7 +3693,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000013.jpg",
@@ -2830,7 +3770,12 @@
           "artists": [
             {
               "id": 999165,
-              "name": "Travis Scott"
+              "name": "Travis Scott",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+                "prefix": "a2cf86a0.p.999165/"
+              }
             }
           ],
           "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000014.jpg",
@@ -3134,7 +4079,36 @@
             "600000000000172": "600000000000172.flac"
           }
         }
-      ]
+      ],
+      "artists": {
+        "593298": {
+          "id": 593298,
+          "name": "Tyler, The Creator",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/4076749/8fb1ae5e.p.593298/%%",
+            "prefix": "8fb1ae5e.p.593298/"
+          }
+        },
+        "999165": {
+          "id": 999165,
+          "name": "Travis Scott",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/192707/a2cf86a0.p.999165/%%",
+            "prefix": "a2cf86a0.p.999165/"
+          }
+        },
+        "17605093": {
+          "id": 17605093,
+          "name": "JDFLAG",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/14270105/6629f08c.p.17605093/%%",
+            "prefix": "6629f08c.p.17605093/"
+          }
+        }
+      }
     }
   ]
 }
