@@ -2,13 +2,833 @@
   "sources": [
     {
       "tracks": {
-        "36063265": { "title": "Школа" }
+        "36063265": {
+          "title": "Школа"
+        },
+        "600000000000001": {
+          "title": "DEATHCAMP",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 189774
+        },
+        "600000000000002": {
+          "title": "BUFFALO",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 159943
+        },
+        "600000000000003": {
+          "title": "PILOT (feat. Syd)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 209447
+        },
+        "600000000000004": {
+          "title": "RUN (feat. ScHoolboy Q, Toro Y Moi)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 69042
+        },
+        "600000000000005": {
+          "title": "FIND YOUR WINGS (feat. Kali Uchis, Syd, Roy Ayers)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 179063
+        },
+        "600000000000006": {
+          "title": "CHERRY BOMB",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 269314
+        },
+        "600000000000007": {
+          "title": "BLOW MY LOAD",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 190306
+        },
+        "600000000000008": {
+          "title": "2SEATER",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 409761
+        },
+        "600000000000009": {
+          "title": "THE BROWN STAINS OF DARKEESE LATIFAH PART 6-12 (REMIX)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 191905
+        },
+        "600000000000010": {
+          "title": "FUCKING YOUNG / PERFECT (feat. Charlie Wilson, Kali Uchis, Syd, Toro Y Moi)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 401555
+        },
+        "600000000000011": {
+          "title": "SMUCKERS (feat. Kanye West, Lil Wayne)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 334365
+        },
+        "600000000000012": {
+          "title": "KEEP DA O'S (feat. Pharrell Williams, Coco O.)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 248583
+        },
+        "600000000000013": {
+          "title": "OKAGA, CA (feat. Alice Smith, Leon Ware)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 396733
+        },
+        "600000000000014": {
+          "title": "Foreword (feat. Rex Orange County)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 194222
+        },
+        "600000000000015": {
+          "title": "Where This Flower Blooms (feat. Frank Ocean)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 194762
+        },
+        "600000000000016": {
+          "title": "Sometimes...",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 36108
+        },
+        "600000000000017": {
+          "title": "See You Again (feat. Kali Uchis)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 180377
+        },
+        "600000000000018": {
+          "title": "Who Dat Boy (feat. A$AP Rocky)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 204856
+        },
+        "600000000000019": {
+          "title": "Pothole (feat. Jaden Smith)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 237815
+        },
+        "600000000000020": {
+          "title": "Garden Shed (feat. Estelle)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 223336
+        },
+        "600000000000021": {
+          "title": "Boredom (feat. Rex Orange County, Anna Of The North)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 320421
+        },
+        "600000000000022": {
+          "title": "I Ain't Got Time!",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 206609
+        },
+        "600000000000023": {
+          "title": "911 / Mr. Lonely (feat. Frank Ocean, Steve Lacy)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 255694
+        },
+        "600000000000024": {
+          "title": "Droppin' Seeds (feat. Lil Wayne)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 59971
+        },
+        "600000000000025": {
+          "title": "November",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 225347
+        },
+        "600000000000026": {
+          "title": "Glitter",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 224872
+        },
+        "600000000000027": {
+          "title": "Enjoy Right Now, Today (feat. Pharrell Williams)",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 235011
+        },
+        "600000000000028": {
+          "title": "IGOR'S THEME",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 200684
+        },
+        "600000000000029": {
+          "title": "EARFQUAKE",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 190073
+        },
+        "600000000000030": {
+          "title": "I THINK",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 212016
+        },
+        "600000000000031": {
+          "title": "EXACTLY WHAT YOU RUN FROM YOU END UP CHASING",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 14627
+        },
+        "600000000000032": {
+          "title": "RUNNING OUT OF TIME",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 177219
+        },
+        "600000000000033": {
+          "title": "NEW MAGIC WAND",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 195327
+        },
+        "600000000000034": {
+          "title": "A BOY IS A GUN*",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 210253
+        },
+        "600000000000035": {
+          "title": "PUPPET",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 179003
+        },
+        "600000000000036": {
+          "title": "WHAT'S GOOD",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 205637
+        },
+        "600000000000037": {
+          "title": "GONE, GONE / THANK YOU",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 375387
+        },
+        "600000000000038": {
+          "title": "I DON'T LOVE YOU ANYMORE",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 161200
+        },
+        "600000000000039": {
+          "title": "ARE WE STILL FRIENDS?",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 265480
+        },
+        "600000000000040": {
+          "title": "St. Chroma",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 197020
+        },
+        "600000000000041": {
+          "title": "Rah Tah Tah",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 165413
+        },
+        "600000000000042": {
+          "title": "Noid",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 284364
+        },
+        "600000000000043": {
+          "title": "Darling, I",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 253834
+        },
+        "600000000000044": {
+          "title": "Hey Jane",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 240742
+        },
+        "600000000000045": {
+          "title": "I Killed You",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 168421
+        },
+        "600000000000046": {
+          "title": "Judge Judy",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 269622
+        },
+        "600000000000047": {
+          "title": "Sticky",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 255916
+        },
+        "600000000000048": {
+          "title": "Take Your Mask Off",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 253910
+        },
+        "600000000000049": {
+          "title": "Tomorrow",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 182326
+        },
+        "600000000000050": {
+          "title": "Thought I Was Dead",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 207273
+        },
+        "600000000000051": {
+          "title": "Mother",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 280791
+        },
+        "600000000000052": {
+          "title": "Like Him",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 279479
+        },
+        "600000000000053": {
+          "title": "Balloon",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 154233
+        },
+        "600000000000054": {
+          "title": "I Hope You Find Your Way Home",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "durationMs": 269704
+        }
+      },
+      "albums": {
+        "2100000001": {
+          "title": "Cherry Bomb",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000001.jpg",
+          "releaseDate": "2015-04-13T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000001"
+              },
+              {
+                "id": "600000000000002"
+              },
+              {
+                "id": "600000000000003"
+              },
+              {
+                "id": "600000000000004"
+              },
+              {
+                "id": "600000000000005"
+              },
+              {
+                "id": "600000000000006"
+              },
+              {
+                "id": "600000000000007"
+              },
+              {
+                "id": "600000000000008"
+              },
+              {
+                "id": "600000000000009"
+              },
+              {
+                "id": "600000000000010"
+              },
+              {
+                "id": "600000000000011"
+              },
+              {
+                "id": "600000000000012"
+              },
+              {
+                "id": "600000000000013"
+              }
+            ]
+          ]
+        },
+        "2100000002": {
+          "title": "Flower Boy",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000002.jpeg",
+          "releaseDate": "2017-07-21T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000014"
+              },
+              {
+                "id": "600000000000015"
+              },
+              {
+                "id": "600000000000016"
+              },
+              {
+                "id": "600000000000017"
+              },
+              {
+                "id": "600000000000018"
+              },
+              {
+                "id": "600000000000019"
+              },
+              {
+                "id": "600000000000020"
+              },
+              {
+                "id": "600000000000021"
+              },
+              {
+                "id": "600000000000022"
+              },
+              {
+                "id": "600000000000023"
+              },
+              {
+                "id": "600000000000024"
+              },
+              {
+                "id": "600000000000025"
+              },
+              {
+                "id": "600000000000026"
+              },
+              {
+                "id": "600000000000027"
+              }
+            ]
+          ]
+        },
+        "2100000003": {
+          "title": "IGOR",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000003.jpg",
+          "releaseDate": "2019-05-17T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000028"
+              },
+              {
+                "id": "600000000000029"
+              },
+              {
+                "id": "600000000000030"
+              },
+              {
+                "id": "600000000000031"
+              },
+              {
+                "id": "600000000000032"
+              },
+              {
+                "id": "600000000000033"
+              },
+              {
+                "id": "600000000000034"
+              },
+              {
+                "id": "600000000000035"
+              },
+              {
+                "id": "600000000000036"
+              },
+              {
+                "id": "600000000000037"
+              },
+              {
+                "id": "600000000000038"
+              },
+              {
+                "id": "600000000000039"
+              }
+            ]
+          ]
+        },
+        "2100000004": {
+          "title": "CHROMAKOPIA+",
+          "artists": [
+            {
+              "id": 593298,
+              "name": "Tyler, The Creator"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000004.jpg",
+          "releaseDate": "2024-10-29T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000040"
+              },
+              {
+                "id": "600000000000041"
+              },
+              {
+                "id": "600000000000042"
+              },
+              {
+                "id": "600000000000043"
+              },
+              {
+                "id": "600000000000044"
+              },
+              {
+                "id": "600000000000045"
+              },
+              {
+                "id": "600000000000046"
+              },
+              {
+                "id": "600000000000047"
+              },
+              {
+                "id": "600000000000048"
+              },
+              {
+                "id": "600000000000049"
+              },
+              {
+                "id": "600000000000050"
+              },
+              {
+                "id": "600000000000051"
+              },
+              {
+                "id": "600000000000052"
+              },
+              {
+                "id": "600000000000053"
+              },
+              {
+                "id": "600000000000054"
+              }
+            ]
+          ]
+        }
       },
       "tracksStorages": [
         {
           "urlTemplate": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/tracks/%%",
           "tracks": {
-            "36063265": "36063265.flac"
+            "36063265": "36063265.flac",
+            "600000000000001": "600000000000001.flac",
+            "600000000000002": "600000000000002.flac",
+            "600000000000003": "600000000000003.flac",
+            "600000000000004": "600000000000004.flac",
+            "600000000000005": "600000000000005.flac",
+            "600000000000006": "600000000000006.flac",
+            "600000000000007": "600000000000007.flac",
+            "600000000000008": "600000000000008.flac",
+            "600000000000009": "600000000000009.flac",
+            "600000000000010": "600000000000010.flac",
+            "600000000000011": "600000000000011.flac",
+            "600000000000012": "600000000000012.flac",
+            "600000000000013": "600000000000013.flac",
+            "600000000000014": "600000000000014.flac",
+            "600000000000015": "600000000000015.flac",
+            "600000000000016": "600000000000016.flac",
+            "600000000000017": "600000000000017.flac",
+            "600000000000018": "600000000000018.flac",
+            "600000000000019": "600000000000019.flac",
+            "600000000000020": "600000000000020.flac",
+            "600000000000021": "600000000000021.flac",
+            "600000000000022": "600000000000022.flac",
+            "600000000000023": "600000000000023.flac",
+            "600000000000024": "600000000000024.flac",
+            "600000000000025": "600000000000025.flac",
+            "600000000000026": "600000000000026.flac",
+            "600000000000027": "600000000000027.flac",
+            "600000000000028": "600000000000028.flac",
+            "600000000000029": "600000000000029.flac",
+            "600000000000030": "600000000000030.flac",
+            "600000000000031": "600000000000031.flac",
+            "600000000000032": "600000000000032.flac",
+            "600000000000033": "600000000000033.flac",
+            "600000000000034": "600000000000034.flac",
+            "600000000000035": "600000000000035.flac",
+            "600000000000036": "600000000000036.flac",
+            "600000000000037": "600000000000037.flac",
+            "600000000000038": "600000000000038.flac",
+            "600000000000039": "600000000000039.flac",
+            "600000000000040": "600000000000040.flac",
+            "600000000000041": "600000000000041.flac",
+            "600000000000042": "600000000000042.flac",
+            "600000000000043": "600000000000043.flac",
+            "600000000000044": "600000000000044.flac",
+            "600000000000045": "600000000000045.flac",
+            "600000000000046": "600000000000046.flac",
+            "600000000000047": "600000000000047.flac",
+            "600000000000048": "600000000000048.flac",
+            "600000000000049": "600000000000049.flac",
+            "600000000000050": "600000000000050.flac",
+            "600000000000051": "600000000000051.flac",
+            "600000000000052": "600000000000052.flac",
+            "600000000000053": "600000000000053.flac",
+            "600000000000054": "600000000000054.flac"
           }
         }
       ]
