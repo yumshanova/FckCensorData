@@ -2,6 +2,15 @@
   "sources": [
     {
       "artists": {
+        "644": {
+          "id": 644,
+          "name": "Kanye West",
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+            "prefix": "3d804996.p.644/"
+          }
+        },
         "593298": {
           "id": 593298,
           "name": "Tyler, The Creator",
@@ -40,8 +49,365 @@
         }
       },
       "tracks": {
+        "3264": {
+          "durationMs": 311867,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69593": {
+          "durationMs": 203493,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69788": {
+          "durationMs": 287573,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69789": {
+          "durationMs": 243440,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69793": {
+          "durationMs": 167600,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69795": {
+          "durationMs": 204307,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69797": {
+          "durationMs": 195093,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69800": {
+          "durationMs": 212707,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69802": {
+          "durationMs": 207000,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69804": {
+          "durationMs": 271600,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69806": {
+          "durationMs": 313227,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69810": {
+          "durationMs": 237507,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "69812": {
+          "durationMs": 227893,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840607": {
+          "durationMs": 229253,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840608": {
+          "durationMs": 243747,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840609": {
+          "durationMs": 188307,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840610": {
+          "durationMs": 256093,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840611": {
+          "durationMs": 231520,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840612": {
+          "durationMs": 360280,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840613": {
+          "durationMs": 234853,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840614": {
+          "durationMs": 178040,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840615": {
+          "durationMs": 326947,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "10840616": {
+          "durationMs": 156893,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "21755894": {
+          "durationMs": 186493,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28262832": {
+          "durationMs": 196038,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28292594": {
+          "durationMs": 44832,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309602": {
+          "durationMs": 320681,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309603": {
+          "durationMs": 135927,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309604": {
+          "durationMs": 130289,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309605": {
+          "durationMs": 147251,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309606": {
+          "durationMs": 131765,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309607": {
+          "durationMs": 199876,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309608": {
+          "durationMs": 123376,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309609": {
+          "durationMs": 181577,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309610": {
+          "durationMs": 236108,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309611": {
+          "durationMs": 251584,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309612": {
+          "durationMs": 301587,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309613": {
+          "durationMs": 38332,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309614": {
+          "durationMs": 56550,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309616": {
+          "durationMs": 374412,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28309617": {
+          "durationMs": 200938,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "28349681": {
+          "durationMs": 323303,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "29551592": {
+          "durationMs": 193748,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "29551593": {
+          "durationMs": 372113,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
         "36063265": {
           "title": "Школа"
+        },
+        "41457443": {
+          "durationMs": 188771,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "41457444": {
+          "durationMs": 145509,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "41457445": {
+          "durationMs": 205553,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "41457446": {
+          "durationMs": 123029,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "41457447": {
+          "durationMs": 271386,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "41457448": {
+          "durationMs": 215271,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
+        },
+        "44815969": {
+          "durationMs": 274191,
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          }
         },
         "118338001": {
           "durationMs": 111322,
@@ -4242,9 +4608,1247 @@
             }
           ],
           "durationMs": 190286
+        },
+        "600000000000257": {
+          "title": "See Me Now",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 322465
+        },
+        "600000000000258": {
+          "title": "Live Fast Die Young",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 266024
+        },
+        "600000000000259": {
+          "title": "Power",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 298615
+        },
+        "600000000000260": {
+          "title": "Chain Heavy",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 313529
+        },
+        "600000000000261": {
+          "title": "So Appalled",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 232909
+        },
+        "600000000000262": {
+          "title": "What It Is",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 291125
+        },
+        "600000000000263": {
+          "title": "Diamonds",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 215769
+        },
+        "600000000000264": {
+          "title": "Mama’s Boyfriend",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 313750
+        },
+        "600000000000265": {
+          "title": "Joy",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 302216
+        },
+        "600000000000266": {
+          "title": "Eyes Closed",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 252808
+        },
+        "600000000000267": {
+          "title": "Take One for the Team",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 239529
+        },
+        "600000000000268": {
+          "title": "Shoot Up",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 231750
+        },
+        "600000000000269": {
+          "title": "Flashing Lights II",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 202688
+        },
+        "600000000000270": {
+          "title": "Tragically Beautiful",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 231952
+        },
+        "600000000000271": {
+          "title": "Never See Me Again",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 253341
+        },
+        "600000000000272": {
+          "title": "I Am Not Home",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 165986
+        },
+        "600000000000273": {
+          "title": "Yeezus",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 371750
+        },
+        "600000000000274": {
+          "title": "Send It Up",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 188572
+        },
+        "600000000000275": {
+          "title": "Can’t Get Over Me",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 271979
+        },
+        "600000000000276": {
+          "title": "Talk to Me",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 380591
+        },
+        "600000000000277": {
+          "title": "LOUDER!",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 219998
+        },
+        "600000000000278": {
+          "title": "Good Things Don’t Last",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 198575
+        },
+        "600000000000279": {
+          "title": "Perfect Bitch",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 288226
+        },
+        "600000000000280": {
+          "title": "Blood on the Leaves",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 201447
+        },
+        "600000000000281": {
+          "title": "On Sight",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 161024
+        },
+        "600000000000282": {
+          "title": "GOD!",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 272149
+        },
+        "600000000000283": {
+          "title": "Guilt Trip",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 362596
+        },
+        "600000000000284": {
+          "title": "New Slaves",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 262413
+        },
+        "600000000000285": {
+          "title": "Black Skinhead",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 260585
+        },
+        "600000000000286": {
+          "title": "Emotionless",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 435004
+        },
+        "600000000000287": {
+          "title": "No No No No",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 163803
+        },
+        "600000000000288": {
+          "title": "Hollywood",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 223986
+        },
+        "600000000000289": {
+          "title": "Awesome",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 256000
+        },
+        "600000000000290": {
+          "title": "One I Love",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 131431
+        },
+        "600000000000291": {
+          "title": "Nobody to Love",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 262494
+        },
+        "600000000000292": {
+          "title": "The Storm",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 184645
+        },
+        "600000000000293": {
+          "title": "New Body",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 222317
+        },
+        "600000000000294": {
+          "title": "Bye Bye Baby",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 195372
+        },
+        "600000000000295": {
+          "title": "I Love It",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 127947
+        },
+        "600000000000296": {
+          "title": "Spread Your Wings",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 179975
+        },
+        "600000000000297": {
+          "title": "Hurricane",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 321137
+        },
+        "600000000000298": {
+          "title": "SpaceX",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 207317
+        },
+        "600000000000299": {
+          "title": "Alien",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 360638
+        },
+        "600000000000300": {
+          "title": "Last Name",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 232594
+        },
+        "600000000000301": {
+          "title": "City in the Sky",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 253744
+        },
+        "600000000000302": {
+          "title": "The Garden",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 228670
+        },
+        "600000000000303": {
+          "title": "We Got Love",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 238395
+        },
+        "600000000000304": {
+          "title": "Law of Attraction",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 248901
+        },
+        "600000000000305": {
+          "title": "We Free",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 40496
+        },
+        "600000000000306": {
+          "title": "Chakras",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 191843
+        },
+        "600000000000307": {
+          "title": "Cash to Burn",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 238789
+        },
+        "600000000000308": {
+          "title": "Dreams",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 199065
+        },
+        "600000000000309": {
+          "title": "Survive",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 351643
+        },
+        "600000000000310": {
+          "title": "Wait for God",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 122234
+        },
+        "600000000000311": {
+          "title": "Home",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 148120
+        },
+        "600000000000312": {
+          "title": "WW3",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 103345
+        },
+        "600000000000313": {
+          "title": "COUSINS",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 151824
+        },
+        "600000000000314": {
+          "title": "KING",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 126615
+        },
+        "600000000000315": {
+          "title": "THIS A MUST",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 86710
+        },
+        "600000000000316": {
+          "title": "FATHER (feat. Travis Scott)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 169331
+        },
+        "600000000000317": {
+          "title": "ALL THE LOVE (feat. Andre Troutman)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 229153
+        },
+        "600000000000318": {
+          "title": "PUNCH DRUNK",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 108669
+        },
+        "600000000000319": {
+          "title": "WHATEVER WORKS",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 117636
+        },
+        "600000000000320": {
+          "title": "MAMA’S FAVORITE (feat. Nine Vicious)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 154150
+        },
+        "600000000000321": {
+          "title": "SISTERS AND BROTHERS",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 165028
+        },
+        "600000000000322": {
+          "title": "BULLY (feat. CeeLo Green)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 147629
+        },
+        "600000000000323": {
+          "title": "HIGHS AND LOWS",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 111158
+        },
+        "600000000000324": {
+          "title": "I CAN’T WAIT (feat. Ms. Lauryn Hill)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 137143
+        },
+        "600000000000325": {
+          "title": "WHITE LINES (feat. Andre Troutman)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 130550
+        },
+        "600000000000326": {
+          "title": "CIRCLES",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 91212
+        },
+        "600000000000327": {
+          "title": "PREACHER MAN",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 181663
+        },
+        "600000000000328": {
+          "title": "BEAUTY AND THE BEAST",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 107069
+        },
+        "600000000000329": {
+          "title": "DAMN",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 123623
+        },
+        "600000000000330": {
+          "title": "LAST BREATH (feat. Peso Pluma)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 177514
+        },
+        "600000000000331": {
+          "title": "THIS ONE HERE",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 180513
+        },
+        "600000000000332": {
+          "title": "OK (feat. Don Toliver)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 158193
+        },
+        "600000000000333": {
+          "title": "MISSION CONTROL (feat. The WRLDFMS Tony Williams)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 112752
+        },
+        "600000000000334": {
+          "title": "Bittersweet Poetry (feat. John Mayer)",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "durationMs": 241933
         }
       },
       "albums": {
+        "21078440": {
+          "title": "Graduation",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/5417945/3250ac4e.a.21078440-1/%%",
+          "disclaimers": [],
+          "__fckCensor": {
+            "insertionIndex": null
+          },
+          "volumes": [
+            [
+              {
+                "id": "69797"
+              },
+              {
+                "id": "69793"
+              },
+              {
+                "id": "3264"
+              },
+              {
+                "id": "69789"
+              },
+              {
+                "id": "69802"
+              },
+              {
+                "id": "69804"
+              },
+              {
+                "id": "69795"
+              },
+              {
+                "id": "69806"
+              },
+              {
+                "id": "69810"
+              },
+              {
+                "id": "69812"
+              },
+              {
+                "id": "69800"
+              },
+              {
+                "id": "69593"
+              },
+              {
+                "id": "69788"
+              },
+              {
+                "id": "21755894"
+              },
+              {
+                "id": "600000000000334"
+              }
+            ]
+          ]
+        },
         "38318701": {
           "__fckCensor": {
             "insertionIndex": null
@@ -5515,13 +7119,417 @@
               }
             ]
           ]
+        },
+        "2100000021": {
+          "title": "Good Ass Job",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000021.jpg",
+          "releaseDate": "2009-09-14T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000257"
+              },
+              {
+                "id": "600000000000258"
+              },
+              {
+                "id": "600000000000259"
+              },
+              {
+                "id": "600000000000260"
+              },
+              {
+                "id": "600000000000261"
+              },
+              {
+                "id": "600000000000262"
+              },
+              {
+                "id": "600000000000263"
+              },
+              {
+                "id": "600000000000264"
+              },
+              {
+                "id": "600000000000265"
+              },
+              {
+                "id": "600000000000266"
+              },
+              {
+                "id": "600000000000267"
+              },
+              {
+                "id": "600000000000268"
+              },
+              {
+                "id": "600000000000269"
+              },
+              {
+                "id": "600000000000270"
+              },
+              {
+                "id": "600000000000271"
+              }
+            ]
+          ]
+        },
+        "2100000022": {
+          "title": "Thank God for Drugs",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000022.jpg",
+          "releaseDate": "2013-01-01T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000272"
+              },
+              {
+                "id": "600000000000273"
+              },
+              {
+                "id": "600000000000274"
+              },
+              {
+                "id": "600000000000275"
+              },
+              {
+                "id": "600000000000276"
+              },
+              {
+                "id": "600000000000277"
+              },
+              {
+                "id": "600000000000278"
+              },
+              {
+                "id": "600000000000279"
+              },
+              {
+                "id": "600000000000280"
+              },
+              {
+                "id": "600000000000281"
+              },
+              {
+                "id": "600000000000282"
+              },
+              {
+                "id": "600000000000283"
+              },
+              {
+                "id": "600000000000284"
+              },
+              {
+                "id": "600000000000285"
+              },
+              {
+                "id": "600000000000286"
+              },
+              {
+                "id": "600000000000287"
+              },
+              {
+                "id": "600000000000288"
+              },
+              {
+                "id": "600000000000289"
+              },
+              {
+                "id": "600000000000290"
+              },
+              {
+                "id": "600000000000291"
+              }
+            ]
+          ]
+        },
+        "2100000023": {
+          "title": "Yandhi",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000023.jpg",
+          "releaseDate": "2018-09-29T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000292"
+              },
+              {
+                "id": "600000000000293"
+              },
+              {
+                "id": "600000000000294"
+              },
+              {
+                "id": "600000000000295"
+              },
+              {
+                "id": "600000000000296"
+              },
+              {
+                "id": "600000000000297"
+              },
+              {
+                "id": "600000000000298"
+              },
+              {
+                "id": "600000000000299"
+              },
+              {
+                "id": "600000000000300"
+              },
+              {
+                "id": "600000000000301"
+              },
+              {
+                "id": "600000000000302"
+              },
+              {
+                "id": "600000000000303"
+              },
+              {
+                "id": "600000000000304"
+              },
+              {
+                "id": "600000000000305"
+              },
+              {
+                "id": "600000000000306"
+              },
+              {
+                "id": "600000000000307"
+              },
+              {
+                "id": "600000000000308"
+              },
+              {
+                "id": "600000000000309"
+              },
+              {
+                "id": "600000000000310"
+              },
+              {
+                "id": "600000000000311"
+              }
+            ]
+          ]
+        },
+        "2100000024": {
+          "title": "WW3",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000024.jpg",
+          "releaseDate": "2025-03-26T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000312"
+              }
+            ]
+          ],
+          "type": "single"
+        },
+        "2100000025": {
+          "title": "COUSINS",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000025.jpg",
+          "releaseDate": "2025-04-23T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000313"
+              }
+            ]
+          ],
+          "type": "single"
+        },
+        "2100000026": {
+          "title": "BULLY - DELUXE",
+          "artists": [
+            {
+              "id": 644,
+              "name": "Kanye West",
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/15499524/3d804996.p.644/%%",
+                "prefix": "3d804996.p.644/"
+              }
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/covers/2100000026.jpg",
+          "releaseDate": "2026-06-19T00:00:00Z",
+          "volumes": [
+            [
+              {
+                "id": "600000000000314"
+              },
+              {
+                "id": "600000000000315"
+              },
+              {
+                "id": "600000000000316"
+              },
+              {
+                "id": "600000000000317"
+              },
+              {
+                "id": "600000000000318"
+              },
+              {
+                "id": "600000000000319"
+              },
+              {
+                "id": "600000000000320"
+              },
+              {
+                "id": "600000000000321"
+              },
+              {
+                "id": "600000000000322"
+              },
+              {
+                "id": "600000000000323"
+              },
+              {
+                "id": "600000000000324"
+              },
+              {
+                "id": "600000000000325"
+              },
+              {
+                "id": "600000000000326"
+              },
+              {
+                "id": "600000000000327"
+              },
+              {
+                "id": "600000000000328"
+              },
+              {
+                "id": "600000000000329"
+              },
+              {
+                "id": "600000000000330"
+              },
+              {
+                "id": "600000000000331"
+              },
+              {
+                "id": "600000000000332"
+              },
+              {
+                "id": "600000000000333"
+              }
+            ]
+          ]
         }
       },
       "tracksStorages": [
         {
           "urlTemplate": "raw.githubusercontent.com/yumshanova/FckCensorData/refs/heads/main/tracks/%%",
           "tracks": {
+            "3264": "3264.flac",
+            "69593": "69593.flac",
+            "69788": "69788.flac",
+            "69789": "69789.flac",
+            "69793": "69793.flac",
+            "69795": "69795.flac",
+            "69797": "69797.flac",
+            "69800": "69800.flac",
+            "69802": "69802.flac",
+            "69804": "69804.flac",
+            "69806": "69806.flac",
+            "69810": "69810.flac",
+            "69812": "69812.flac",
+            "10840607": "10840607.flac",
+            "10840608": "10840608.flac",
+            "10840609": "10840609.flac",
+            "10840610": "10840610.flac",
+            "10840611": "10840611.flac",
+            "10840612": "10840612.flac",
+            "10840613": "10840613.flac",
+            "10840614": "10840614.flac",
+            "10840615": "10840615.flac",
+            "10840616": "10840616.flac",
+            "21755894": "21755894.flac",
+            "28262832": "28262832.flac",
+            "28292594": "28292594.flac",
+            "28309602": "28309602.flac",
+            "28309603": "28309603.flac",
+            "28309604": "28309604.flac",
+            "28309605": "28309605.flac",
+            "28309606": "28309606.flac",
+            "28309607": "28309607.flac",
+            "28309608": "28309608.flac",
+            "28309609": "28309609.flac",
+            "28309610": "28309610.flac",
+            "28309611": "28309611.flac",
+            "28309612": "28309612.flac",
+            "28309613": "28309613.flac",
+            "28309614": "28309614.flac",
+            "28309616": "28309616.flac",
+            "28309617": "28309617.flac",
+            "28349681": "28349681.flac",
+            "29551592": "29551592.flac",
+            "29551593": "29551593.flac",
             "36063265": "36063265.flac",
+            "41457443": "41457443.flac",
+            "41457444": "41457444.flac",
+            "41457445": "41457445.flac",
+            "41457446": "41457446.flac",
+            "41457447": "41457447.flac",
+            "41457448": "41457448.flac",
+            "44815969": "44815969.flac",
             "118338001": "118338001.flac",
             "118338002": "118338002.flac",
             "120553043": "120553043.flac",
@@ -5831,7 +7839,85 @@
             "600000000000253": "600000000000253.flac",
             "600000000000254": "600000000000254.flac",
             "600000000000255": "600000000000255.flac",
-            "600000000000256": "600000000000256.flac"
+            "600000000000256": "600000000000256.flac",
+            "600000000000257": "600000000000257.flac",
+            "600000000000258": "600000000000258.flac",
+            "600000000000259": "600000000000259.flac",
+            "600000000000260": "600000000000260.flac",
+            "600000000000261": "600000000000261.flac",
+            "600000000000262": "600000000000262.flac",
+            "600000000000263": "600000000000263.flac",
+            "600000000000264": "600000000000264.flac",
+            "600000000000265": "600000000000265.flac",
+            "600000000000266": "600000000000266.flac",
+            "600000000000267": "600000000000267.flac",
+            "600000000000268": "600000000000268.flac",
+            "600000000000269": "600000000000269.flac",
+            "600000000000270": "600000000000270.flac",
+            "600000000000271": "600000000000271.flac",
+            "600000000000272": "600000000000272.flac",
+            "600000000000273": "600000000000273.flac",
+            "600000000000274": "600000000000274.flac",
+            "600000000000275": "600000000000275.flac",
+            "600000000000276": "600000000000276.flac",
+            "600000000000277": "600000000000277.flac",
+            "600000000000278": "600000000000278.flac",
+            "600000000000279": "600000000000279.flac",
+            "600000000000280": "600000000000280.flac",
+            "600000000000281": "600000000000281.flac",
+            "600000000000282": "600000000000282.flac",
+            "600000000000283": "600000000000283.flac",
+            "600000000000284": "600000000000284.flac",
+            "600000000000285": "600000000000285.flac",
+            "600000000000286": "600000000000286.flac",
+            "600000000000287": "600000000000287.flac",
+            "600000000000288": "600000000000288.flac",
+            "600000000000289": "600000000000289.flac",
+            "600000000000290": "600000000000290.flac",
+            "600000000000291": "600000000000291.flac",
+            "600000000000292": "600000000000292.flac",
+            "600000000000293": "600000000000293.flac",
+            "600000000000294": "600000000000294.flac",
+            "600000000000295": "600000000000295.flac",
+            "600000000000296": "600000000000296.flac",
+            "600000000000297": "600000000000297.flac",
+            "600000000000298": "600000000000298.flac",
+            "600000000000299": "600000000000299.flac",
+            "600000000000300": "600000000000300.flac",
+            "600000000000301": "600000000000301.flac",
+            "600000000000302": "600000000000302.flac",
+            "600000000000303": "600000000000303.flac",
+            "600000000000304": "600000000000304.flac",
+            "600000000000305": "600000000000305.flac",
+            "600000000000306": "600000000000306.flac",
+            "600000000000307": "600000000000307.flac",
+            "600000000000308": "600000000000308.flac",
+            "600000000000309": "600000000000309.flac",
+            "600000000000310": "600000000000310.flac",
+            "600000000000311": "600000000000311.flac",
+            "600000000000312": "600000000000312.flac",
+            "600000000000313": "600000000000313.flac",
+            "600000000000314": "600000000000314.flac",
+            "600000000000315": "600000000000315.flac",
+            "600000000000316": "600000000000316.flac",
+            "600000000000317": "600000000000317.flac",
+            "600000000000318": "600000000000318.flac",
+            "600000000000319": "600000000000319.flac",
+            "600000000000320": "600000000000320.flac",
+            "600000000000321": "600000000000321.flac",
+            "600000000000322": "600000000000322.flac",
+            "600000000000323": "600000000000323.flac",
+            "600000000000324": "600000000000324.flac",
+            "600000000000325": "600000000000325.flac",
+            "600000000000326": "600000000000326.flac",
+            "600000000000327": "600000000000327.flac",
+            "600000000000328": "600000000000328.flac",
+            "600000000000329": "600000000000329.flac",
+            "600000000000330": "600000000000330.flac",
+            "600000000000331": "600000000000331.flac",
+            "600000000000332": "600000000000332.flac",
+            "600000000000333": "600000000000333.flac",
+            "600000000000334": "600000000000334.flac"
           }
         }
       ]
